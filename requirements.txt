@@ -1,0 +1,12 @@
+# Qiskit versions from the internship environment.
+# Other dependencies were not pinned in the original experiment.
+qiskit==2.6.1
+qiskit-machine-learning==0.9.1
+qiskit-aer==0.18.2
+numpy
+scipy
+scikit-learn
+pandas
+matplotlib
+pylatexenc
+jupyterlab

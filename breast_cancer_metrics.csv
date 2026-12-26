@@ -1,0 +1,9 @@
+model,pca_features,accuracy_percent,malignant_recall_percent,false_negatives,false_positives
+QNN (2 qubits),2,93.6,84.4,10,1
+QNN (4 qubits),4,92.4,82.8,11,2
+Logistic regression (2 features),2,92.4,81.2,12,1
+MLP (2 features),2,92.4,81.2,12,1
+Logistic regression (4 features),4,95.3,87.5,8,0
+MLP (4 features),4,95.3,87.5,8,0
+Quantum kernel SVC (4 qubits),4,68.4,40.6,38,16
+Classical RBF SVC (4 features),4,94.7,87.5,8,1

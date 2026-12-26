@@ -16,7 +16,7 @@ The objective is to investigate how competitively small quantum circuits perform
 
 ## Methodology
 
-[Open the project notebook](quantum_breast_cancer_classification.ipynb) · [Recorded results](results/breast_cancer_metrics.csv)
+[Open the project notebook](quantum_breast_cancer_classification.ipynb) · [Recorded results](breast_cancer_metrics.csv)
 
 The project uses the Wisconsin Diagnostic Breast Cancer dataset bundled with scikit-learn (569 samples, 30 features). It compares 2- and 4-qubit QNNs with logistic regression, multilayer perceptrons, and support-vector classifiers.
 
@@ -28,11 +28,11 @@ The project uses the Wisconsin Diagnostic Breast Cancer dataset bundled with sci
 4. Optimize mean squared error using COBYLA (300 evaluations maximum) with a Pauli-Z expectation value readout from the final qubit. Use the sign of that value to classify samples.
 5. Compare with classical baselines on the same PCA features and train/test samples; compare a four-qubit quantum fidelity kernel using a ZZ feature map with an RBF SVC. Report accuracy, malignant recall, false negatives and false positives.
 
-![Two-qubit QNN circuit from the original notebook](assets/two_qubit_circuit.png)
+![Two-qubit QNN circuit from the original notebook](two_qubit_circuit.png)
 
 ### Results
 
-![Accuracy and malignant recall comparison from saved experiments](assets/model_comparison.png)
+![Accuracy and malignant recall comparison from saved experiments](model_comparison.png)
 
 | Model | Accuracy | Malignant recall | False negatives |
 |---|---:|---:|---:|
@@ -47,7 +47,7 @@ The project uses the Wisconsin Diagnostic Breast Cancer dataset bundled with sci
 
 The 2-qubit QNN is competitive with the two-feature classical baselines on this split, but the four-feature classical models perform best. The quantum kernel performed considerably worse. Repeating training across three initialization seeds gave 93.6% ± 0.0% (2 qubits) and 91.0% ± 1.5% (4 qubits). These are saved notebook outputs, not independently reproduced measurements.
 
-![Saved confusion matrices](assets/confusion_matrices.png)
+![Saved confusion matrices](confusion_matrices.png)
 
 ## Reproduce the experiment
 
